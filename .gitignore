@@ -1,0 +1,9 @@
+# Keep local scratch/alternate files out of the GitHub repository
+notebooks/
+Untitled*
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+week 1/archive.zip
+week 1/penguins.csv
+week 1/Titanic-Dataset.csv
