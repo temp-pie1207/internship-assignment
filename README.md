@@ -1,6 +1,6 @@
 # Internship Assignment
 
-Machine Learning & Data Preprocessing assignments completed using Python (`pandas`, `numpy`, `scikit-learn`) on the `Financials.csv` dataset.
+Machine Learning & Data Preprocessing assignments and projects completed using Python (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`).
 
 ## Folder Structure
 
@@ -8,6 +8,13 @@ Machine Learning & Data Preprocessing assignments completed using Python (`panda
 internship-assignment/
 ├── README.md
 ├── .gitignore
+├── mini project 1/
+│   ├── Titanic-Dataset.csv
+│   ├── mini_project_1.py
+│   ├── titanic_cleaned.csv
+│   ├── age_distribution.png
+│   └── screenshots/
+│       └── mini_project_1_output.png
 └── week 1/
     ├── Financials.csv
     ├── assignment_1.py
@@ -44,6 +51,23 @@ internship-assignment/
 
 ![Assignment 3 Output](week%201/screenshots/assignment_3_output.png)
 
+---
+
+## Mini Project 1: Titanic Survival Prediction – Data Cleaning Project
+
+- **Script:** [mini_project_1.py](mini%20project%201/mini_project_1.py)
+- **Raw Dataset:** [Titanic-Dataset.csv](mini%20project%201/Titanic-Dataset.csv) (`891` rows × `12` columns)
+- **Cleaned Output CSV:** [titanic_cleaned.csv](mini%20project%201/titanic_cleaned.csv) (`891` rows × `12` numeric columns, `0` nulls)
+- **Tasks Completed:**
+  - Cleaned missing data (`Age` imputed via `(Pclass, Sex)` group medians, `Embarked` imputed with mode `'S'`, `Cabin` converted to `Has_Cabin` indicator).
+  - Encoded `Sex` using `LabelEncoder` (`Sex_Encoded`) and `Embarked` using `OneHotEncoder` (`Embarked_C`, `Embarked_Q`, `Embarked_S`).
+  - Visualized `Age` distribution before vs. after imputation and by survival status using Matplotlib & Seaborn.
+  - Exported the cleaned dataset to `titanic_cleaned.csv`.
+
+![Titanic Age Distribution](mini%20project%201/age_distribution.png)
+
+![Mini Project 1 Output](mini%20project%201/screenshots/mini_project_1_output.png)
+
 ## How to Run
 
 ```bash
@@ -51,4 +75,7 @@ cd "week 1"
 python3 assignment_1.py
 python3 assignment_2.py
 python3 assignment_3.py
+
+cd "../mini project 1"
+python3 mini_project_1.py
 ```
